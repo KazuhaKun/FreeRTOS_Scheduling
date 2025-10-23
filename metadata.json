@@ -1,0 +1,5 @@
+{
+  "name": "FreeRTOS Task Scheduler Visualizer",
+  "description": "An interactive, animated web application to demonstrate the FreeRTOS task scheduling process. It visualizes how tasks of different priorities are managed in ready lists and selected by the scheduler, including preemption and round-robin scenarios.",
+  "requestFramePermissions": []
+}
